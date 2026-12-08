@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m currently working on Frontend Development<br>👀 I’m interested in Full Stack Web Development<br>🌱 I’m currently Working as a Software Engineer at SA Technologies<br>💞️ I’m looking to collaborate on Web Development<br>📩 Ask me about technologies & facts 
+👋 Hi, I’m Software Engineer<br>👀 I’m interested in Full Stack Web Development<br>🌱 I’m currently Working as a Senior Software Engineer at SA Technologies Inc<br>💞️ I’m looking to collaborate on Web Development<br>📩 Ask me about technologies & facts 
 
 
 ## 🌐 Socials:
